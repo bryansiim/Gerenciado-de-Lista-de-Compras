@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Gerenciador de Lista de Compras", "Gerenciador de Lista de Compras.csproj", "{46F6A8C7-297A-4557-BFDE-DEF066282FE0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{46F6A8C7-297A-4557-BFDE-DEF066282FE0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{46F6A8C7-297A-4557-BFDE-DEF066282FE0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{46F6A8C7-297A-4557-BFDE-DEF066282FE0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{46F6A8C7-297A-4557-BFDE-DEF066282FE0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {4B4B55FF-5A38-4B7E-8A50-F9CC8AA9488E}
+	EndGlobalSection
+EndGlobal

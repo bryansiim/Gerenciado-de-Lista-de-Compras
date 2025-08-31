@@ -1,0 +1,14 @@
+C:\Visual Studio\C#Projects\Gerenciador de Lista de Compras\bin\Debug\net8.0\Gerenciador de Lista de Compras.exe
+C:\Visual Studio\C#Projects\Gerenciador de Lista de Compras\bin\Debug\net8.0\Gerenciador de Lista de Compras.deps.json
+C:\Visual Studio\C#Projects\Gerenciador de Lista de Compras\bin\Debug\net8.0\Gerenciador de Lista de Compras.runtimeconfig.json
+C:\Visual Studio\C#Projects\Gerenciador de Lista de Compras\bin\Debug\net8.0\Gerenciador de Lista de Compras.dll
+C:\Visual Studio\C#Projects\Gerenciador de Lista de Compras\bin\Debug\net8.0\Gerenciador de Lista de Compras.pdb
+C:\Visual Studio\C#Projects\Gerenciador de Lista de Compras\obj\Debug\net8.0\Gerenciador de Lista de Compras.GeneratedMSBuildEditorConfig.editorconfig
+C:\Visual Studio\C#Projects\Gerenciador de Lista de Compras\obj\Debug\net8.0\Gerenciador de Lista de Compras.AssemblyInfoInputs.cache
+C:\Visual Studio\C#Projects\Gerenciador de Lista de Compras\obj\Debug\net8.0\Gerenciador de Lista de Compras.AssemblyInfo.cs
+C:\Visual Studio\C#Projects\Gerenciador de Lista de Compras\obj\Debug\net8.0\Gerenciador de Lista de Compras.csproj.CoreCompileInputs.cache
+C:\Visual Studio\C#Projects\Gerenciador de Lista de Compras\obj\Debug\net8.0\Gerenciador de Lista de Compras.dll
+C:\Visual Studio\C#Projects\Gerenciador de Lista de Compras\obj\Debug\net8.0\refint\Gerenciador de Lista de Compras.dll
+C:\Visual Studio\C#Projects\Gerenciador de Lista de Compras\obj\Debug\net8.0\Gerenciador de Lista de Compras.pdb
+C:\Visual Studio\C#Projects\Gerenciador de Lista de Compras\obj\Debug\net8.0\Gerenciador de Lista de Compras.genruntimeconfig.cache
+C:\Visual Studio\C#Projects\Gerenciador de Lista de Compras\obj\Debug\net8.0\ref\Gerenciador de Lista de Compras.dll
